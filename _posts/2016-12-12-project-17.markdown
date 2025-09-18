@@ -1,0 +1,69 @@
+---
+layout: default
+modal-id: 17
+name-project: MUSAC - Guide Museum (San Cristobal de las Casas Museum)
+date: 2016-12-12
+img: cake.png
+alt: image-alt
+section: clients
+project-date: December 2016
+client: San Cristobal de las Casas Museum - Freelancer
+tech: Unity (C#) - Vuforia - Content provided by San Cristobal de las Casas Museum
+rol: Programmer - Game Design - UX & UI
+platform: Mobile (AppStore & PlayStore) - Not available for now due to contract with the owner
+project-link:
+description: >
+  <h4>About this project</h4>
+  <p class="text-justify">Augmented reality application designed to enhance the museum experience by transforming static exhibits into interactive ones. The experience enabled:</p>
+  
+  <p class="text-justify">
+   <ul class="styled-list">
+        <li>Interacting with works of art: Photographs, murals, and paintings acted as triggers for digital content.</li>
+        <li>Immersive multimedia content: Documentary videos, explanatory motion graphics, manipulable 3D models, and narrated audio (voiceovers, sound effects).</li>
+        <li>Education and entertainment: Historical context, artistic techniques, and interesting facts about each work.</li>
+   </ul>
+  </p>
+
+  <div class="left-aligned-content">
+  <h4>Key Contributions</h4>
+  <ul class="styled-list">
+    <li><strong>Programming and AR Integration:</strong>
+      <ul>
+        <li>Implementing image and marker tracking with Vuforia.</li>
+        <li>Implementation of image tracking based on the visual characteristics of the works.</li>
+        <li>Haptic interaction with 3D models (rotate, scale, explore details).</li>
+      </ul>
+    </li>
+    <li><strong>UX/UI Design:</strong>
+      <ul>
+        <li>Minimalist interface that didn't interfere with the museum experience.</li>
+        <li>Subtle animations for transitions between content (e.g., text fade-ins, progressive zoom).</li>
+        <li>Accessibility mode (subtitles, audio description).</li>
+      </ul>
+    </li>
+    <li><strong>Publishing and Optimization</strong>
+      <ul>
+        <li>iOS and Android builds with performance tweaks for older devices.</li>
+        <li>App size reduction (<100 MB) through adaptive asset compression.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h4>Challenges and Learnings</h4>
+  <ul class="styled-list">
+    <li><strong>Technical complexity:</strong> Synchronizing multiple media types (e.g., audio matching 3D animations).</li>
+    <li><strong>Variable environments:</strong> Dim museum lighting and limited viewing angles impacted tracking.</li>
+    <li><strong>Key lesson:</strong> The need for on-site testing with real visitors to refine the UX.</li>
+  </div>
+video: https://drive.google.com/file/d/1Lw7D9SsfG4dkV4YDUGZQxK5pvI2ivzzk/preview
+---
+
+<div class="embed-responsive" style="background: url('img/portfolio/{{ post.img }}') center/cover;">
+  <iframe 
+    src="{{ page.video }}" 
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen
+    class="w-full h-full">
+  </iframe>
+</div>
